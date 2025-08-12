@@ -1,0 +1,17 @@
+openai
+sqlalchemy
+pydantic
+pyyaml
+python-dotenv
+fastapi
+uvicorn
+pymysql
+langchain
+langchain-community
+langchain-core
+SpeechRecognition
+pyaudio
+langchain-openai
+pyprojroot
+gradio
+fastapi
